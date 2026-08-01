@@ -1,0 +1,12 @@
+{
+  "name": "mark-cli",
+  "version": "1.0.0",
+  "description": "Bookmark important code files in your repos",
+  "main": "book.js",
+  "bin": {
+    "mark": "book.js"
+  },
+  "keywords": ["bookmark", "cli", "code"],
+  "author": "Your Name",
+  "license": "MIT"
+}
