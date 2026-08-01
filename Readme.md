@@ -1,13 +1,19 @@
-# Mark CLI
 
-Bookmark important files in your code repositories.
+# Mark-cli
+
+Bookmark important files in your repos.
 
 ## Installation
-npm install -g mark-cli
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/YOUR_USERNAME/mark-cli/master/install.sh | bash
+```
 
 ## Usage
-mark '<file-path>' <title> [color]
-mark list [color]
 
-## Colors
-red, blue, green
+```bash
+mark '/path/to/file' title [color]
+mark list [color]
+```
+
+Colors: red, blue, green
