@@ -6,7 +6,7 @@ Bookmark important files in your repos.
 ## Installation
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/YOUR_USERNAME/mark-cli/master/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/sharathdoes/mark-cli/master/install.sh | bash
 ```
 
 ## Usage
