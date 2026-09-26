@@ -12,7 +12,7 @@ curl -fsSL https://raw.githubusercontent.com/sharathdoes/mark-cli/master/install
 ## Usage
 
 ```bash
-mark '/path/to/file' title [color]
+mark '/path/to/file' [color]
 mark list [color]
 ```
 
